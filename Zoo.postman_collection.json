@@ -1,0 +1,58 @@
+{
+  "info": {
+    "name": "Zoo Ticket Booking",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Ticket prices",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/tickets"
+      }
+    },
+    {
+      "name": "Create booking",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/bookings",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Asha\",\n  \"visitDate\": \"2027-01-15\",\n  \"adults\": 2,\n  \"children\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "All bookings",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/bookings"
+      }
+    },
+    {
+      "name": "Booking by id",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/bookings/1"
+      }
+    },
+    {
+      "name": "Cancel booking",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/bookings/1"
+      }
+    }
+  ]
+}
